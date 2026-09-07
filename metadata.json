@@ -1,0 +1,6 @@
+{
+  "name": "Ignazys",
+  "description": "Sistema de Gestión Educativa - Control de asistencia escolar y calendarización",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
